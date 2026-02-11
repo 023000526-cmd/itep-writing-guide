@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>ITEP Writing Guide | Complete Academic Writing Course</title>
+    <meta name="description" content="Complete ITEP Academic Plus Writing preparation guide with strategies, practice prompts, and scoring rubrics">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#7c3aed',
+                        accent: '#06b6d4',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Reset and Base */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Mobile-First Navigation */
+        .mobile-menu {
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+        
+        .overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Chapter Animations */
+        .chapter-section {
+            display: none;
+            animation: fadeSlide 0.4s ease-out;
+        }
+        
+        .chapter-section.active {
+            display: block;
+        }
+        
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Card Hover Effects */
+        .hover-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hover-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        
+        /* Touch-friendly buttons */
+        .touch-btn {
+            min-height: 44px;
+            min-width: 44px;
+        }
+        
+        /* Textarea focus */
+        .focus-ring:focus {
+            outline: none;
+            ring: 2px;
+            ring-color: #4f46e5;
+            ring-offset: 2px;
+        }
+        
+        /* Mobile optimizations */
+        @media (max-width: 640px) {
+            .mobile-full {
+                width: 100%;
+            }
+            
+            .mobile-stack {
+                flex-direction: column;
+            }
+            
+            .mobile-text-sm {
+                font-size: 0.875rem;
+            }
+        }
+        
+        /* Prevent zoom on input focus for iOS */
+        input, textarea, select {
+            font-size: 16px;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Print styles */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    
+    <!-- Mobile Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50 border-b border-slate-200">
+        <div class="flex items-center justify-between px-4 h-16">
+            <button onclick="toggleMobileMenu()" class="touch-btn flex items-center justify-center text-slate-600 hover:text-primary transition-colors lg:hidden">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+            
+            <div class="flex items-center flex-1 justify-center lg:justify-start lg:ml-0">
+                <i class="fas fa-pen-nib text-2xl text-primary mr-3"></i>
+                <div class="hidden sm:block">
+                    <h1 class="font-bold text-lg leading-tight text-slate-900">ITEP Writing</h1>
+                    <p class="text-xs text-slate-500">Complete Guide</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <div class="hidden md:block text-right">
+                    <div class="text-xs text-slate-500">Progress</div>
+                    <div class="text-sm font-bold text-primary" id="header-progress">0%</div>
+                </div>
+                <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center">
+                    <i class="fas fa-user text-slate-400"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu Overlay -->
+    <div class="overlay fixed inset-0 bg-black/50 z-40 lg:hidden" onclick="toggleMobileMenu()"></div>
+    
+    <!-- Mobile Sidebar Menu -->
+    <nav class="mobile-menu fixed top-16 left-0 bottom-0 w-72 bg-white shadow-xl z-50 overflow-y-auto lg:hidden border-r border-slate-200">
+        <div class="p-4">
+            <div class="mb-6">
+                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Navigation</div>
+                <div class="space-y-1">
+                    <button onclick="showChapter('intro'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="intro">
+                        <span class="w-6 text-center mr-3 text-slate-400"><i class="fas fa-home"></i></span>
+                        Introduction
+                    </button>
+                    <button onclick="showChapter('ch1'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch1">
+                        <span class="w-6 text-center mr-3 text-slate-400">1</span>
+                        Scoring System
+                    </button>
+                    <button onclick="showChapter('ch2'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch2">
+                        <span class="w-6 text-center mr-3 text-slate-400">2</span>
+                        Strategies
+                    </button>
+                    <button onclick="showChapter('ch3'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch3">
+                        <span class="w-6 text-center mr-3 text-slate-400">3</span>
+                        Thinking Skills
+                    </button>
+                    <button onclick="showChapter('ch4'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch4">
+                        <span class="w-6 text-center mr-3 text-slate-400">4</span>
+                        Effective Writing
+                    </button>
+                    <button onclick="showChapter('ch5'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch5">
+                        <span class="w-6 text-center mr-3 text-slate-400">5</span>
+                        Paragraphs
+                    </button>
+                    <button onclick="showChapter('ch6'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch6">
+                        <span class="w-6 text-center mr-3 text-slate-400">6</span>
+                        Cohesion
+                    </button>
+                    <button onclick="showChapter('ch7'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch7">
+                        <span class="w-6 text-center mr-3 text-slate-400">7</span>
+                        Formal Style
+                    </button>
+                    <button onclick="showChapter('ch8'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch8">
+                        <span class="w-6 text-center mr-3 text-slate-400">8</span>
+                        Practice
+                    </button>
+                    <button onclick="showChapter('ch9'); toggleMobileMenu();" class="chapter-nav-mobile w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center" data-chapter="ch9">
+                        <span class="w-6 text-center mr-3 text-slate-400">9</span>
+                        Quiz
+                    </button>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-200 pt-4">
+                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Your Progress</div>
+                <div class="bg-slate-100 rounded-full h-2 mb-2">
+                    <div id="mobile-progress-bar" class="bg-primary h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <div class="text-xs text-slate-600 text-center">
+                    <span id="mobile-progress-text">0/10 chapters</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Desktop Layout -->
+    <div class="flex min-h-screen pt-16">
+        
+        <!-- Desktop Sidebar (hidden on mobile) -->
+        <aside class="hidden lg:block w-72 bg-white border-r border-slate-200 fixed top-16 bottom-0 overflow-y-auto">
+            <div class="p-6">
+                <div class="mb-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-pen-nib text-2xl text-primary mr-3"></i>
+                        <div>
+                            <h2 class="font-bold text-slate-900">ITEP Writing</h2>
+                            <p class="text-xs text-slate-500">Unit 4 Complete Guide</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-50 rounded-xl p-4 mb-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-semibold text-slate-600">Course Progress</span>
+                            <span id="desktop-progress-text" class="text-xs font-bold text-primary">0%</span>
+                        </div>
+                        <div class="bg-slate-200 rounded-full h-2">
+                            <div id="desktop-progress-bar" class="bg-primary h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="space-y-1">
+                    <button onclick="showChapter('intro')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="intro">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fas fa-home text-xs"></i>
+                        </span>
+                        <span class="flex-1">Introduction</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch1')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch1">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">1</span>
+                        <span class="flex-1">Scoring System</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch2')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch2">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">2</span>
+                        <span class="flex-1">Strategies</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch3')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch3">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">3</span>
+                        <span class="flex-1">Thinking Skills</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch4')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch4">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">4</span>
+                        <span class="flex-1">Effective Writing</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch5')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch5">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">5</span>
+                        <span class="flex-1">Paragraphs</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch6')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch6">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">6</span>
+                        <span class="flex-1">Cohesion</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch7')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch7">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">7</span>
+                        <span class="flex-1">Formal Style</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch8')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch8">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">8</span>
+                        <span class="flex-1">Practice</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                    
+                    <button onclick="showChapter('ch9')" class="chapter-nav-desktop w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center group" data-chapter="ch9">
+                        <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center mr-3 group-hover:bg-primary group-hover:text-white transition-colors text-xs font-bold">9</span>
+                        <span class="flex-1">Quiz</span>
+                        <i class="fas fa-check-circle text-slate-300 opacity-0 transition-opacity check-icon"></i>
+                    </button>
+                </nav>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="flex-1 lg:ml-72 p-4 sm:p-6 lg:p-8 max-w-5xl mx-auto w-full">
+            
+            <!-- INTRODUCTION CHAPTER -->
+            <section id="chapter-intro" class="chapter-section active">
+                <div class="bg-gradient-to-br from-primary to-secondary rounded-2xl p-6 sm:p-10 text-white mb-8 shadow-lg">
+                    <div class="max-w-3xl">
+                        <span class="inline-block px-3 py-1 bg-white/20 rounded-full text-xs font-semibold mb-4">UNIT 4</span>
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 leading-tight">Academic Writing</h1>
+                        <p class="text-lg sm:text-xl text-indigo-100 mb-6">Complete preparation guide for the ITEP Academic Plus Writing Section</p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-white/10 rounded-lg text-sm backdrop-blur-sm">
+                                <i class="fas fa-clock mr-2"></i>25 minutes
+                            </span>
+                            <span class="px-4 py-2 bg-white/10 rounded-lg text-sm backdrop-blur-sm">
+                                <i class="fas fa-tasks mr-2"></i>2 Tasks
+                            </span>
+                            <span class="px-4 py-2 bg-white/10 rounded-lg text-sm backdrop-blur-sm">
+                                <i class="fas fa-star mr-2"></i>Target: Score 6+
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover-card">
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-envelope text-blue-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 mb-2">Task 1: Guided Writing</h3>
+                        <p class="text-slate-600 text-sm mb-3">Write an email, message, or short response</p>
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <div class="flex justify-between"><span>Time:</span> <span class="font-semibold">5 min</span></div>
+                            <div class="flex justify-between"><span>Words:</span> <span class="font-semibold">50-100</span></div>
+                            <div class="flex justify-between"><span>Format:</span> <span class="font-semibold">Semi-formal</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover-card">
+                        <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-file-alt text-purple-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 mb-2">Task 2: Academic Essay</h3>
+                        <p class="text-slate-600 text-sm mb-3">Argumentative or expository essay</p>
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <div class="flex justify-between"><span>Time:</span> <span class="font-semibold">20 min</span></div>
+                            <div class="flex justify-between"><span>Words:</span> <span class="font-semibold">180-250+</span></div>
+                            <div class="flex justify-between"><span>Format:</span> <span class="font-semibold">Formal</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover-card sm:col-span-2 lg:col-span-1">
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-award text-green-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 mb-2">Scoring Focus</h3>
+                        <p class="text-slate-600 text-sm mb-3">Four equally weighted criteria</p>
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Task Response</div>
+                            <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Organization</div>
+                            <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Language Use</div>
+                            <div class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Vocabulary</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6">Exam Structure Overview</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex flex-col sm:flex-row gap-4 p-4 bg-slate-50 rounded-xl border-l-4 border-blue-500">
+                            <div class="sm:w-24 flex-shrink-0">
+                                <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold">TASK 1</span>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-slate-900 mb-2">Short Guided Writing</h3>
+                                <p class="text-slate-600 text-sm mb-3">You will be asked to write a short email, letter, or response based on a specific situation. You must include 3 specific points from the prompt.</p>
+                                <div class="bg-white p-3 rounded-lg border border-slate-200 text-sm">
+                                    <p class="text-slate-700 italic">"Write an email to your professor (70-100 words). Explain why you missed class, ask about the homework assignment, and request a meeting to discuss your grade."</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4 p-4 bg-slate-50 rounded-xl border-l-4 border-purple-500">
+                            <div class="sm:w-24 flex-shrink-0">
+                                <span class="inline-block px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-bold">TASK 2</span>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-slate-900 mb-2">Academic Essay Writing</h3>
+                                <p class="text-slate-600 text-sm mb-3">Write a formal academic essay responding to a prompt. Common types include opinion essays, advantage/disadvantage essays, problem/solution essays, and compare/contrast essays.</p>
+                                <div class="bg-white p-3 rounded-lg border border-slate-200 text-sm">
+                                    <p class="text-slate-700 italic">"Some people think the best way to reduce crime is to give criminals longer prison sentences. To what extent do you agree or disagree?"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-amber-50 border border-amber-200 rounded-xl">
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-amber-500 text-xl mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-amber-900 mb-1">Key Strategy</h4>
+                                <p class="text-amber-800 text-sm">Always spend 3-5 minutes planning before writing. A well-planned essay scores higher than a rushed one. Use the PEEL method for body paragraphs and ensure you answer all parts of the prompt.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 1: SCORING -->
+            <section id="chapter-ch1" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 1</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Scoring the Writing Section</h1>
+                    <p class="text-slate-600 mt-2">Understanding ITEP rubrics and evaluation criteria</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-8">
+                    <div class="px-6 py-4 bg-slate-50 border-b border-slate-200">
+                        <h2 class="font-bold text-slate-900">Official ITEP Writing Rubric (Task 2)</h2>
+                    </div>
+                    <div class="p-6 overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead>
+                                <tr class="bg-indigo-50">
+                                    <th class="px-4 py-3 text-left font-bold text-indigo-900 border-b-2 border-indigo-100">Criterion</th>
+                                    <th class="px-4 py-3 text-center font-bold text-indigo-900 border-b-2 border-indigo-100 w-24">Weight</th>
+                                    <th class="px-4 py-3 text-left font-bold text-indigo-900 border-b-2 border-indigo-100">Description</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr>
+                                    <td class="px-4 py-4 font-bold text-slate-900">Task Fulfillment</td>
+                                    <td class="px-4 py-4 text-center"><span class="inline-flex px-2 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold">25%</span></td>
+                                    <td class="px-4 py-4 text-slate-600">Addresses all parts of the prompt; develops ideas with sufficient supporting details; maintains focus on the topic throughout</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-4 font-bold text-slate-900">Organization & Development</td>
+                                    <td class="px-4 py-4 text-center"><span class="inline-flex px-2 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold">25%</span></td>
+                                    <td class="px-4 py-4 text-slate-600">Clear logical structure; effective introduction and conclusion; cohesive paragraphs with smooth transitions; ideas progress logically</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-4 font-bold text-slate-900">Language Use (Grammar)</td>
+                                    <td class="px-4 py-4 text-center"><span class="inline-flex px-2 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-bold">25%</span></td>
+                                    <td class="px-4 py-4 text-slate-600">Variety of sentence structures; accurate verb tenses; subject-verb agreement; articles and prepositions used correctly; errors do not impede communication</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-4 font-bold text-slate-900">Vocabulary</td>
+                                    <td class="px-4 py-4 text-center"><span class="inline-flex px-2 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold">25%</span></td>
+                                    <td class="px-4 py-4 text-slate-600">Academic and precise word choices; appropriate register (formal); effective use of collocations; minimal repetition; spelling does not distract</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-green-600 font-bold">6</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900">Score 5-6 (Advanced)</h3>
+                        </div>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Complete response with fully developed ideas and specific examples</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Sophisticated organizational patterns with seamless transitions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Complex grammatical structures with minor errors that do not interfere with meaning</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Precise, sophisticated vocabulary appropriate to academic context</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-red-600 font-bold">3</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900">Score 1-3 (Basic)</h3>
+                        </div>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fas fa-times-circle text-red-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Incomplete or partially off-topic response; limited development</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times-circle text-red-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Weak organization; ideas may be disconnected or repetitive</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times-circle text-red-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Simple sentence structures; frequent errors that may impede understanding</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times-circle text-red-500 mr-3 mt-1"></i>
+                                <span class="text-slate-700">Basic vocabulary; repetitive word choices; informal register</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-6">
+                    <h3 class="font-bold text-indigo-900 mb-4 flex items-center">
+                        <i class="fas fa-clipboard-check mr-2"></i>
+                        Pre-Submission Checklist
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Clear introduction with thesis statement</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Each body paragraph has a clear topic sentence</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Used transition words between sentences and paragraphs</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Conclusion summarizes main points (not just repeats)</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">No contractions (can't, won't, don't, it's)</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Word count: 250+ words (Task 2)</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Answered all parts of the prompt</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 text-primary rounded focus:ring-primary border-slate-300 mt-0.5">
+                            <span class="text-sm text-slate-700 group-hover:text-slate-900">Academic vocabulary (not casual/colloquial)</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 2: STRATEGIES -->
+            <section id="chapter-ch2" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 2</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Strategies for Success</h1>
+                    <p class="text-slate-600 mt-2">Proven techniques to maximize your writing score</p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                        <div class="flex flex-col sm:flex-row items-start gap-4">
+                            <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 text-xl font-bold flex-shrink-0">1</div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-slate-900 text-lg mb-2">The 3-Minute Planning Rule</h3>
+                                <p class="text-slate-600 mb-4">Never start writing immediately. Use the first 3 minutes to analyze and organize:</p>
+                                <div class="grid sm:grid-cols-3 gap-4">
+                                    <div class="bg-slate-50 p-4 rounded-lg">
+                                        <div class="font-bold text-indigo-900 text-sm mb-1">Minute 1: Analyze</div>
+                                        <p class="text-xs text-slate-600">Read carefully. What exactly is the question asking? Underline key words.</p>
+                                    </div>
+                                    <div class="bg-slate-50 p-4 rounded-lg">
+                                        <div class="font-bold text-indigo-900 text-sm mb-1">Minute 2: Brainstorm</div>
+                                        <p class="text-xs text-slate-600">Quickly list 3-4 main ideas or arguments. Don't filter yet.</p>
+                                    </div>
+                                    <div class="bg-slate-50 p-4 rounded-lg">
+                                        <div class="font-bold text-indigo-900 text-sm mb-1">Minute 3: Structure</div>
+                                        <p class="text-xs text-slate-600">Decide: Thesis statement + 2-3 main points. Create a mini-outline.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                        <div class="flex flex-col sm:flex-row items-start gap-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 text-xl font-bold flex-shrink-0">2</div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-slate-900 text-lg mb-2">Time Management Breakdown</h3>
+                                <p class="text-slate-600 mb-4">Stick to this schedule for Task 2 (25 minutes total):</p>
+                                <div class="bg-slate-50 rounded-xl p-4">
+                                    <div class="flex flex-col sm:flex-row items-stretch gap-2 text-center text-sm">
+                                        <div class="flex-1 bg-blue-100 rounded-lg p-3">
+                                            <div class="font-bold text-blue-800 text-lg">0-3 min</div>
+                                            <div class="text-blue-700">Planning</div>
+                                        </div>
+                                        <div class="hidden sm:flex items-center text-slate-400">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </div>
+                                        <div class="flex-1 bg-purple-100 rounded-lg p-3">
+                                            <div class="font-bold text-purple-800 text-lg">3-22 min</div>
+                                            <div class="text-purple-700">Writing</div>
+                                        </div>
+                                        <div class="hidden sm:flex items-center text-slate-400">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </div>
+                                        <div class="flex-1 bg-green-100 rounded-lg p-3">
+                                            <div class="font-bold text-green-800 text-lg">22-25 min</div>
+                                            <div class="text-green-700">Review</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                        <div class="flex flex-col sm:flex-row items-start gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-green-600 text-xl font-bold flex-shrink-0">3</div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-slate-900 text-lg mb-2">The Sandwich Method for Body Paragraphs</h3>
+                                <p class="text-slate-600 mb-4">Every body paragraph should follow this structure:</p>
+                                <div class="flex flex-col sm:flex-row items-stretch gap-3">
+                                    <div class="flex-1 text-center p-4 bg-indigo-50 rounded-lg border-2 border-indigo-200">
+                                        <div class="font-bold text-indigo-900 mb-1">Top Bread</div>
+                                        <div class="text-sm text-indigo-700">Topic Sentence</div>
+                                        <div class="text-xs text-slate-500 mt-1">States the main idea</div>
+                                    </div>
+                                    <div class="flex-1 text-center p-4 bg-purple-50 rounded-lg border-2 border-purple-200">
+                                        <div class="font-bold text-purple-900 mb-1">Filling</div>
+                                        <div class="text-sm text-purple-700">Explanation + Examples</div>
+                                        <div class="text-xs text-slate-500 mt-1">Develop and support</div>
+                                    </div>
+                                    <div class="flex-1 text-center p-4 bg-green-50 rounded-lg border-2 border-green-200">
+                                        <div class="font-bold text-green-900 mb-1">Bottom Bread</div>
+                                        <div class="text-sm text-green-700">Link/Conclusion</div>
+                                        <div class="text-xs text-slate-500 mt-1">Connect to thesis</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-red-50 border border-red-200 rounded-xl p-6">
+                        <h3 class="font-bold text-red-900 mb-4 flex items-center">
+                            <i class="fas fa-exclamation-triangle mr-2"></i>
+                            Critical Mistakes to Avoid
+                        </h3>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>No planning:</strong> Writing without structure leads to disorganized essays</span>
+                            </div>
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>Going off-topic:</strong> Including irrelevant information loses points</span>
+                            </div>
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>Contractions:</strong> Can't, won't, don't, it's are too informal</span>
+                            </div>
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>Short paragraphs:</strong> 1-2 sentence paragraphs lack development</span>
+                            </div>
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>Basic vocabulary:</strong> Repeating "good," "bad," "big," "small"</span>
+                            </div>
+                            <div class="flex items-start text-red-800 text-sm">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <span><strong>No examples:</strong> Making claims without evidence</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 3: THINKING SKILLS -->
+            <section id="chapter-ch3" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 3</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Developing Thinking Skills</h1>
+                    <p class="text-slate-600 mt-2">Generate quality ideas under pressure</p>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4">The WWWWWH Technique</h3>
+                        <p class="text-slate-600 text-sm mb-4">Use these questions to analyze any topic deeply:</p>
+                        <div class="space-y-3">
+                            <div class="flex items-center p-3 bg-blue-50 rounded-lg">
+                                <span class="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">W</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">What</div>
+                                    <div class="text-xs text-slate-600">What is the issue exactly?</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-green-50 rounded-lg">
+                                <span class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">W</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">Why</div>
+                                    <div class="text-xs text-slate-600">Why is it important? Causes?</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-purple-50 rounded-lg">
+                                <span class="w-8 h-8 bg-purple-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">W</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">When</div>
+                                    <div class="text-xs text-slate-600">Time frame? Historical context?</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-orange-50 rounded-lg">
+                                <span class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">W</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">Where</div>
+                                    <div class="text-xs text-slate-600">Geographic/social context?</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-pink-50 rounded-lg">
+                                <span class="w-8 h-8 bg-pink-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">W</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">Who</div>
+                                    <div class="text-xs text-slate-600">Who is affected? Stakeholders?</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-indigo-50 rounded-lg">
+                                <span class="w-8 h-8 bg-indigo-500 text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">H</span>
+                                <div>
+                                    <div class="font-semibold text-slate-900 text-sm">How</div>
+                                    <div class="text-xs text-slate-600">How does it work? Solutions?</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4">Pros vs Cons Analysis</h3>
+                        <p class="text-slate-600 text-sm mb-4">For opinion questions, divide your paper:</p>
+                        <div class="border-2 border-slate-200 rounded-xl overflow-hidden">
+                            <div class="grid grid-cols-2 divide-x divide-slate-200">
+                                <div class="p-4 bg-green-50">
+                                    <h4 class="font-bold text-green-800 mb-3 text-center text-sm uppercase">Advantages</h4>
+                                    <ul class="space-y-2 text-sm text-slate-700">
+                                        <li>• Main benefit 1</li>
+                                        <li>• Main benefit 2</li>
+                                        <li>• Specific example</li>
+                                    </ul>
+                                </div>
+                                <div class="p-4 bg-red-50">
+                                    <h4 class="font-bold text-red-800 mb-3 text-center text-sm uppercase">Disadvantages</h4>
+                                    <ul class="space-y-2 text-sm text-slate-700">
+                                        <li>• Counter-argument 1</li>
+                                        <li>• Counter-argument 2</li>
+                                        <li>• Limitation/issue</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="p-3 bg-slate-100 text-center border-t border-slate-200">
+                                <p class="text-sm font-semibold text-slate-700">Your opinion: Which side is stronger?</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-3 bg-amber-50 rounded-lg border border-amber-200">
+                            <p class="text-xs text-amber-800"><strong>Tip:</strong> Even if you have a strong opinion, acknowledging the opposite view makes your argument more balanced and sophisticated.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                    <h3 class="font-bold text-slate-900 mb-6">Practical Example: Brainstorming</h3>
+                    <div class="bg-slate-100 p-4 rounded-lg mb-6">
+                        <p class="font-semibold text-slate-900">Prompt: "Should governments ban single-use plastic bags?"</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <h4 class="font-bold text-green-700 mb-3 flex items-center">
+                                <i class="fas fa-check-circle mr-2"></i> Arguments FOR (Ban)
+                            </h4>
+                            <ul class="space-y-3 text-sm text-slate-700">
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-green-500 mr-2 mt-1"></i>
+                                    <span>Marine pollution reduction (turtles, fish entanglement)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-green-500 mr-2 mt-1"></i>
+                                    <span>Decomposition takes 400-1000 years</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-green-500 mr-2 mt-1"></i>
+                                    <span>Alternatives available (reusable, biodegradable)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-green-500 mr-2 mt-1"></i>
+                                    <span>Precedent: Bangladesh banned bags in 2002</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-red-700 mb-3 flex items-center">
+                                <i class="fas fa-times-circle mr-2"></i> Arguments AGAINST
+                            </h4>
+                            <ul class="space-y-3 text-sm text-slate-700">
+                                <li class="flex items-start">
+                                    <i class="fas fa-dollar-sign text-red-500 mr-2 mt-1"></i>
+                                    <span>Cost burden on low-income consumers</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-briefcase text-red-500 mr-2 mt-1"></i>
+                                    <span>Plastic industry job losses</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-tree text-red-500 mr-2 mt-1"></i>
+                                    <span>Paper alternatives also harm environment (deforestation)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-graduation-cap text-red-500 mr-2 mt-1"></i>
+                                    <span>Education might work better than bans</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-4">
+                        <h4 class="font-bold text-indigo-900 mb-2">Resulting Thesis Statement:</h4>
+                        <p class="text-indigo-800 text-sm italic">"While banning plastic bags may cause short-term economic inconvenience for some consumers, the long-term environmental benefits justify this measure, provided that affordable alternatives are made available to all citizens."</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 4: EFFECTIVE WRITING -->
+            <section id="chapter-ch4" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 4</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Features of Effective Writing</h1>
+                    <p class="text-slate-600 mt-2">Six characteristics that distinguish high-level writing</p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-blue-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">1. Clarity</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">Every sentence must convey a clear idea. Avoid ambiguity, unclear pronoun references, and convoluted structures.</p>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+                                    <div class="text-red-800 font-bold text-sm mb-2">❌ UNCLEAR</div>
+                                    <p class="text-sm text-slate-700">"It is said that they think this policy might help but not everyone agrees with them about it."</p>
+                                    <p class="text-xs text-red-600 mt-2">Who are "they"? What is "it"? Vague and confusing.</p>
+                                </div>
+                                <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                                    <div class="text-green-800 font-bold text-sm mb-2">✓ CLEAR</div>
+                                    <p class="text-sm text-slate-700">"Although policymakers argue that stricter regulations will reduce pollution, many industry experts disagree with this assessment."</p>
+                                    <p class="text-xs text-green-600 mt-2">Specific subjects and clear references.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-purple-500 to-purple-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">2. Conciseness</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">Eliminate unnecessary words. Every word should add value. Avoid redundancies and empty phrases.</p>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-sm">
+                                    <thead class="bg-slate-50">
+                                        <tr>
+                                            <th class="px-4 py-2 text-left font-semibold text-slate-700">Wordy Phrase</th>
+                                            <th class="px-4 py-2 text-left font-semibold text-slate-700">Concise Alternative</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200">
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">due to the fact that</td><td class="px-4 py-2 text-green-700 font-semibold">because</td></tr>
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">in the event that</td><td class="px-4 py-2 text-green-700 font-semibold">if</td></tr>
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">at this point in time</td><td class="px-4 py-2 text-green-700 font-semibold">now</td></tr>
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">in order to</td><td class="px-4 py-2 text-green-700 font-semibold">to</td></tr>
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">a large number of</td><td class="px-4 py-2 text-green-700 font-semibold">many</td></tr>
+                                        <tr><td class="px-4 py-2 text-red-600 line-through">in the vicinity of</td><td class="px-4 py-2 text-green-700 font-semibold">near</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-green-500 to-green-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">3. Lexical Precision</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">Use the exact word for each context. Avoid repetition and vague vocabulary.</p>
+                            <div class="grid sm:grid-cols-3 gap-4">
+                                <div class="bg-slate-50 p-4 rounded-lg">
+                                    <div class="font-bold text-slate-900 mb-2 text-sm">Instead of "good":</div>
+                                    <ul class="text-sm text-slate-600 space-y-1">
+                                        <li>• beneficial</li>
+                                        <li>• advantageous</li>
+                                        <li>• favorable</li>
+                                        <li>• positive</li>
+                                        <li>• effective</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-lg">
+                                    <div class="font-bold text-slate-900 mb-2 text-sm">Instead of "bad":</div>
+                                    <ul class="text-sm text-slate-600 space-y-1">
+                                        <li>• detrimental</li>
+                                        <li>• adverse</li>
+                                        <li>• problematic</li>
+                                        <li>• unfavorable</li>
+                                        <li>• damaging</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-lg">
+                                    <div class="font-bold text-slate-900 mb-2 text-sm">Instead of "big":</div>
+                                    <ul class="text-sm text-slate-600 space-y-1">
+                                        <li>• substantial</li>
+                                        <li>• significant</li>
+                                        <li>• considerable</li>
+                                        <li>• extensive</li>
+                                        <li>• remarkable</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-orange-500 to-orange-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">4. Syntactic Variety</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">Combine different sentence types to demonstrate grammatical control.</p>
+                            <div class="space-y-4 text-sm">
+                                <div class="p-3 bg-slate-50 rounded-lg">
+                                    <span class="font-bold text-slate-900">Simple:</span>
+                                    <span class="text-slate-600">Technology changes society. It affects communication.</span>
+                                </div>
+                                <div class="p-3 bg-indigo-50 rounded-lg border-l-4 border-indigo-400">
+                                    <span class="font-bold text-indigo-900">Compound:</span>
+                                    <span class="text-slate-600">Technology changes society, <strong>and</strong> it affects communication, <strong>but</strong> not always positively.</span>
+                                </div>
+                                <div class="p-3 bg-purple-50 rounded-lg border-l-4 border-purple-400">
+                                    <span class="font-bold text-purple-900">Complex:</span>
+                                    <span class="text-slate-600"><strong>Although</strong> technology changes society rapidly, its effects on communication remain difficult to predict <strong>because</strong> human behavior is unpredictable.</span>
+                                </div>
+                                <div class="p-3 bg-green-50 rounded-lg border-l-4 border-green-400">
+                                    <span class="font-bold text-green-900">Compound-Complex:</span>
+                                    <span class="text-slate-600">Technology changes society, <strong>and</strong> it affects communication profoundly <strong>because</strong> it alters how people interact, <strong>although</strong> traditional methods still persist.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-pink-500 to-pink-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">5. Register Appropriateness</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">Maintain a consistently formal academic tone. Avoid colloquialisms, slang, and emotional expressions.</p>
+                            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4">
+                                <h4 class="font-semibold text-amber-900 mb-3">Markers of Formality:</h4>
+                                <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <p class="font-semibold text-slate-700 mb-1">Impersonal constructions:</p>
+                                        <p class="text-slate-600">"It is argued that..." vs "I think that..."</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-slate-700 mb-1">Passive voice:</p>
+                                        <p class="text-slate-600">"The study was conducted" vs "They did the study"</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-slate-700 mb-1">Nominalizations:</p>
+                                        <p class="text-slate-600">"The implementation of" vs "Implementing"</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-slate-700 mb-1">Attitude adverbs:</p>
+                                        <p class="text-slate-600">"Interestingly," "Significantly," "Apparently"</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-indigo-500 to-indigo-600 px-6 py-4">
+                            <h3 class="text-white font-bold text-lg">6. Global Coherence</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 mb-4">All parts of your essay must connect logically to the central thesis. Every paragraph should serve the overall argument.</p>
+                            <div class="bg-slate-100 p-4 rounded-lg font-mono text-sm">
+                                <div class="mb-2 text-slate-800"><strong>Intro:</strong> Thesis = "Technology improves education through accessibility and engagement"</div>
+                                <div class="mb-2 text-indigo-700">↓ BP1: Accessibility (online courses, rural areas)</div>
+                                <div class="mb-2 text-purple-700">↓ BP2: Engagement (interactive tools, motivation)</div>
+                                <div class="text-slate-800"><strong>Conclusion:</strong> Restates thesis in different words</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 5: PARAGRAPHS -->
+            <section id="chapter-ch5" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 5</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Developing Paragraphs</h1>
+                    <p class="text-slate-600 mt-2">The PEEL method - The formula for perfect paragraphs</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-6 sm:p-10 mb-8 border border-indigo-200">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-indigo-900 mb-2">PEEL Method</h2>
+                        <p class="text-indigo-700">Point → Explain → Example → Link</p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white rounded-xl p-6 shadow-sm text-center">
+                            <div class="w-16 h-16 bg-indigo-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">P</div>
+                            <h3 class="font-bold text-slate-900 mb-2">Point</h3>
+                            <p class="text-sm text-slate-600">Topic Sentence: The main idea of the paragraph</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-sm text-center">
+                            <div class="w-16 h-16 bg-purple-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">E</div>
+                            <h3 class="font-bold text-slate-900 mb-2">Explain</h3>
+                            <p class="text-sm text-slate-600">Develop and clarify your point with reasoning</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-sm text-center">
+                            <div class="w-16 h-16 bg-pink-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">E</div>
+                            <h3 class="font-bold text-slate-900 mb-2">Example</h3>
+                            <p class="text-sm text-slate-600">Specific evidence, data, or case study</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-sm text-center">
+                            <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">L</div>
+                            <h3 class="font-bold text-slate-900 mb-2">Link</h3>
+                            <p class="text-sm text-slate-600">Connect back to the thesis or next idea</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8 mb-8">
+                    <h3 class="font-bold text-slate-900 mb-6">Complete PEEL Paragraph Example</h3>
+                    <div class="space-y-4 font-mono text-sm leading-relaxed">
+                        <div class="p-4 bg-indigo-50 border-l-4 border-indigo-500 rounded-r-lg">
+                            <span class="inline-block px-2 py-1 bg-indigo-600 text-white text-xs rounded mb-2 font-bold">POINT</span>
+                            <p class="text-slate-800">One significant benefit of remote work is the potential for increased productivity among employees.</p>
+                        </div>
+                        <div class="p-4 bg-purple-50 border-l-4 border-purple-500 rounded-r-lg">
+                            <span class="inline-block px-2 py-1 bg-purple-600 text-white text-xs rounded mb-2 font-bold">EXPLAIN</span>
+                            <p class="text-slate-800">Without the distractions commonly found in traditional office environments, such as unnecessary meetings or colleague interruptions, workers can concentrate more intensely on their core responsibilities and complete tasks more efficiently.</p>
+                        </div>
+                        <div class="p-4 bg-pink-50 border-l-4 border-pink-500 rounded-r-lg">
+                            <span class="inline-block px-2 py-1 bg-pink-600 text-white text-xs rounded mb-2 font-bold">EXAMPLE</span>
+                            <p class="text-slate-800">For instance, a comprehensive study conducted by Stanford University found that remote workers completed thirteen percent more calls than their in-office counterparts, demonstrating a measurable increase in output when employees work from home.</p>
+                        </div>
+                        <div class="p-4 bg-green-50 border-l-4 border-green-500 rounded-r-lg">
+                            <span class="inline-block px-2 py-1 bg-green-600 text-white text-xs rounded mb-2 font-bold">LINK</span>
+                            <p class="text-slate-800">Therefore, organizations that implement flexible work arrangements are likely to see substantial gains in workplace efficiency and overall performance.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-red-50 border border-red-200 rounded-xl p-6">
+                        <h4 class="font-bold text-red-900 mb-4">❌ Common Paragraph Mistakes</h4>
+                        <ul class="space-y-3 text-sm text-red-800">
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <div><strong>Short paragraphs:</strong> 1-2 sentences don't develop ideas sufficiently</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <div><strong>Multiple ideas:</strong> One paragraph should focus on ONE main point</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <div><strong>Examples without explanation:</strong> "For example, China." Why China? What does it show?</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-600 mr-2 mt-1"></i>
+                                <div><strong>Missing link:</strong> The paragraph feels "hanging" without connection</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-green-50 border border-green-200 rounded-xl p-6">
+                        <h4 class="font-bold text-green-900 mb-4">✓ Best Practices</h4>
+                        <ul class="space-y-3 text-sm text-green-800">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                                <div><strong>Optimal length:</strong> 80-120 words, 4-6 sentences</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                                <div><strong>Clear topic sentence:</strong> At the beginning, announces the paragraph's focus</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                                <div><strong>Specific examples:</strong> Data, studies, concrete cases</div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                                <div><strong>Strong ending:</strong> Connects to thesis or previews next point</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 6: COHESION -->
+            <section id="chapter-ch6" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 6</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Cohesion and Coherence</h1>
+                    <p class="text-slate-600 mt-2">Logical connectors and advanced flow techniques</p>
+                </div>
+                
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6 mb-8">
+                    <h3 class="font-bold text-blue-900 mb-4">Key Difference</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-blue-800 mb-2">Coherence (Macro)</h4>
+                            <p class="text-sm text-blue-900">Ideas make logical sense. The reader can follow your reasoning. How paragraphs connect to each other and to the thesis.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-blue-800 mb-2">Cohesion (Micro)</h4>
+                            <p class="text-sm text-blue-900">Sentences are grammatically connected. Use of connectors, references, synonyms. How sentences connect within the paragraph.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4 flex items-center text-green-700">
+                            <i class="fas fa-plus-circle mr-2"></i> Addition
+                        </h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>furthermore</span><span class="text-xs text-slate-500">moreover (formal)</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>moreover</span><span class="text-xs text-slate-500">besides</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>in addition</span><span class="text-xs text-slate-500">additionally</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>besides</span><span class="text-xs text-slate-500">apart from</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>also / as well</span><span class="text-xs text-slate-500">too</span></div>
+                        </div>
+                        <div class="mt-3 p-2 bg-green-50 rounded text-xs text-slate-700">
+                            <strong>E.g.:</strong> "The policy reduces costs. <em>Furthermore</em>, it improves efficiency."
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4 flex items-center text-red-700">
+                            <i class="fas fa-exchange-alt mr-2"></i> Contrast
+                        </h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>however</span><span class="text-xs text-slate-500">nevertheless</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>nevertheless</span><span class="text-xs text-slate-500">nonetheless (formal)</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>on the other hand</span><span class="text-xs text-slate-500">conversely</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>although / though</span><span class="text-xs text-slate-500">even though</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>whereas / while</span><span class="text-xs text-slate-500">whilst (UK)</span></div>
+                        </div>
+                        <div class="mt-3 p-2 bg-red-50 rounded text-xs text-slate-700">
+                            <strong>E.g.:</strong> "The plan is expensive. <em>However</em>, the benefits justify the cost."
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4 flex items-center text-green-700">
+                            <i class="fas fa-arrow-right mr-2"></i> Cause & Effect
+                        </h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>therefore</span><span class="text-xs text-slate-500">thus (formal)</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>consequently</span><span class="text-xs text-slate-500">as a result</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>as a result</span><span class="text-xs text-slate-500">resulting in</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>thus / hence</span><span class="text-xs text-slate-500">accordingly</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>this leads to</span><span class="text-xs text-slate-500">giving rise to</span></div>
+                        </div>
+                        <div class="mt-3 p-2 bg-green-50 rounded text-xs text-slate-700">
+                            <strong>E.g.:</strong> "Investment increased. <em>Consequently</em>, employment rose."
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="font-bold text-slate-900 mb-4 flex items-center text-yellow-700">
+                            <i class="fas fa-lightbulb mr-2"></i> Exemplification
+                        </h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>for example</span><span class="text-xs text-slate-500">for instance</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>for instance</span><span class="text-xs text-slate-500">e.g. (avoid in formal)</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>such as</span><span class="text-xs text-slate-500">like (informal)</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>namely</span><span class="text-xs text-slate-500">specifically</span></div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 rounded"><span>in particular</span><span class="text-xs text-slate-500">particularly</span></div>
+                        </div>
+                        <div class="mt-3 p-2 bg-yellow-50 rounded text-xs text-slate-700">
+                            <strong>E.g.:</strong> "Many countries, <em>for example</em> Germany, have succeeded."
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-indigo-900 text-white rounded-xl p-6 sm:p-8">
+                    <h3 class="font-bold text-lg mb-4">Transformation: From Choppy to Cohesive</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-indigo-300 text-sm mb-2">❌ DISCONNECTED</div>
+                            <p class="text-sm leading-relaxed opacity-90">"Technology is good. People can work from home. This is convenient. Companies save money. Employees are happy."</p>
+                        </div>
+                        <div>
+                            <div class="text-green-300 text-sm mb-2">✓ COHESIVE VERSION</div>
+                            <p class="text-sm leading-relaxed">"Technology has enabled remote work, <strong>which</strong> offers considerable convenience for employees. <strong>Moreover</strong>, <strong>this</strong> arrangement allows companies to reduce overhead costs <strong>while</strong> maintaining employee satisfaction. <strong>Consequently</strong>, both employers and workers benefit from <strong>such</strong> flexible arrangements."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 7: FORMAL STYLE -->
+            <section id="chapter-ch7" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 7</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">A Formal Writing Style</h1>
+                    <p class="text-slate-600 mt-2">Academic register: what to avoid and what to use</p>
+                </div>
+                
+                <div class="bg-red-50 border border-red-200 rounded-xl p-6 mb-8">
+                    <h3 class="font-bold text-red-900 mb-4">⛔ STRICTLY PROHIBITED in Formal Writing</h3>
+                    <div class="grid sm:grid-cols-3 gap-4 text-sm">
+                        <div>
+                            <h4 class="font-semibold text-red-800 mb-2">Contractions</h4>
+                            <ul class="space-y-1 text-red-700">
+                                <li>can't → cannot</li>
+                                <li>won't → will not</li>
+                                <li>don't → do not</li>
+                                <li>it's → it is</li>
+                                <li>that's → that is</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-red-800 mb-2">Colloquialisms</h4>
+                            <ul class="space-y-1 text-red-700">
+                                <li>a lot of → many/much</li>
+                                <li>get → obtain/receive</li>
+                                <li>stuff → material/items</li>
+                                <li>thing → aspect/factor</li>
+                                <li>big → substantial</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-red-800 mb-2">Informal Expressions</h4>
+                            <ul class="space-y-1 text-red-700">
+                                <li>I think → It is believed</li>
+                                <li>etc. → and so forth</li>
+                                <li>plus → in addition</li>
+                                <li>kind of → somewhat</li>
+                                <li>totally → completely</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-8">
+                    <div class="px-6 py-4 bg-slate-50 border-b border-slate-200">
+                        <h3 class="font-bold text-slate-900">Dictionary of Transformations</h3>
+                    </div>
+                    <div class="p-0">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-sm">
+                                <thead class="bg-slate-100">
+                                    <tr>
+                                        <th class="px-6 py-3 text-left font-semibold text-slate-700">Informal (Avoid)</th>
+                                        <th class="px-6 py-3 text-left font-semibold text-slate-700">Formal (Use)</th>
+                                        <th class="px-6 py-3 text-left font-semibold text-slate-700 hidden sm:table-cell">Context</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200">
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">buy</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">purchase, acquire</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Economics, business</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">need</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">require, necessitate</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Requirements</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">help</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">assist, aid, facilitate</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Support</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">end</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">terminate, conclude</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Finalization</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">start</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">commence, initiate</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Beginning</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">use</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">utilize, employ</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Resource usage</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">make</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">produce, create, generate</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Production</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="px-6 py-3 text-red-600 line-through">keep</td>
+                                        <td class="px-6 py-3 text-green-700 font-medium">maintain, retain, preserve</td>
+                                        <td class="px-6 py-3 text-slate-500 hidden sm:table-cell">Maintenance</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-6">
+                    <h3 class="font-bold text-indigo-900 mb-4">Academic Vocabulary by Function</h3>
+                    <div class="grid sm:grid-cols-3 gap-4 text-sm">
+                        <div class="bg-white p-4 rounded-lg">
+                            <div class="font-bold text-slate-900 mb-2">To Argue</div>
+                            <p class="text-slate-600">argue, claim, contend, assert, maintain, suggest, propose</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <div class="font-bold text-slate-900 mb-2">To Analyze</div>
+                            <p class="text-slate-600">analyze, examine, investigate, evaluate, assess, demonstrate</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <div class="font-bold text-slate-900 mb-2">To Discuss</div>
+                            <p class="text-slate-600">discuss, debate, consider, acknowledge, concede, refute</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- CHAPTER 8: PRACTICE -->
+            <section id="chapter-ch8" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 8</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Practice Writing</h1>
+                    <p class="text-slate-600 mt-2">Interactive practice with real ITEP prompts</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-6">
+                    <label class="block text-sm font-medium text-slate-700 mb-2">Select a practice prompt:</label>
+                    <select id="prompt-select" class="w-full p-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white" onchange="loadPrompt()">
+                        <option value="1">[Opinion] Should governments spend more on space exploration or environment?</option>
+                        <option value="2">[Advantages/Disadvantages] Discuss pros and cons of social media for teenagers</option>
+                        <option value="3">[Problem/Solution] Traffic congestion: causes and solutions</option>
+                        <option value="4">[Comparison] Working for large companies vs small businesses</option>
+                        <option value="5">[Argument] Is climate change the biggest threat to humanity?</option>
+                    </select>
+                </div>
+                
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-6">
+                    <h4 class="font-bold text-amber-900 mb-2">Selected Prompt:</h4>
+                    <p id="current-prompt" class="text-amber-800 italic">"Should governments spend more money on space exploration or environmental protection? Give your opinion."</p>
+                    <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                        <span class="bg-white px-3 py-1 rounded-full border border-amber-300">Time: 25 minutes</span>
+                        <span class="bg-white px-3 py-1 rounded-full border border-amber-300">Words: 250-300</span>
+                        <span class="bg-white px-3 py-1 rounded-full border border-amber-300">Type: Opinion Essay</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-2">
+                        <label class="font-semibold text-slate-900">Your essay (minimum 250 words):</label>
+                        <div class="flex items-center gap-3">
+                            <span id="word-count" class="text-sm font-medium text-slate-500">0 words</span>
+                            <div class="w-24 bg-slate-200 rounded-full h-2">
+                                <div id="word-progress" class="bg-primary h-2 rounded-full transition-all" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <textarea id="essay-textarea" class="w-full h-64 p-4 border border-slate-300 rounded-lg font-mono text-sm leading-relaxed focus:ring-2 focus:ring-primary focus:border-primary resize-y" placeholder="Write your essay here... Remember to use PEEL structure, formal vocabulary, and no contractions." oninput="countWords()"></textarea>
+                    
+                    <div class="flex flex-col sm:flex-row gap-3 mt-4">
+                        <button onclick="clearText()" class="px-4 py-2 bg-slate-200 text-slate-700 rounded-lg hover:bg-slate-300 transition-colors text-sm font-medium sm:flex-none">
+                            <i class="fas fa-trash mr-2"></i>Clear
+                        </button>
+                        <button onclick="loadSample()" class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg hover:bg-indigo-200 transition-colors text-sm font-medium sm:flex-none">
+                            <i class="fas fa-eye mr-2"></i>View Sample
+                        </button>
+                        <button onclick="analyzeEssay()" class="flex-1 px-4 py-2 bg-primary text-white rounded-lg hover:bg-indigo-700 transition-colors text-sm font-medium">
+                            <i class="fas fa-check-circle mr-2"></i>Analyze My Essay
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="analysis-results" class="hidden mt-6 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <!-- Analysis results appear here -->
+                </div>
+            </section>
+            
+            <!-- CHAPTER 9: QUIZ -->
+            <section id="chapter-ch9" class="chapter-section">
+                <div class="mb-8">
+                    <span class="text-primary font-semibold text-sm uppercase tracking-wider">Chapter 9</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Knowledge Check</h1>
+                    <p class="text-slate-600 mt-2">Test your understanding of ITEP writing concepts</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                    <div id="quiz-container">
+                        <div class="space-y-8">
+                            <div class="quiz-question pb-6 border-b border-slate-200">
+                                <p class="font-semibold text-slate-900 mb-4">1. What is the correct structure for a body paragraph using the PEEL method?</p>
+                                <div class="space-y-3">
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q1" value="a" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Introduction, Body, Conclusion</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q1" value="b" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Point, Explain, Example, Link</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q1" value="c" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Thesis, Antithesis, Synthesis</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-question pb-6 border-b border-slate-200">
+                                <p class="font-semibold text-slate-900 mb-4">2. What does maintaining a "formal writing style" mean in ITEP?</p>
+                                <div class="space-y-3">
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q2" value="a" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Using extremely complex vocabulary regardless of context</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q2" value="b" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Avoiding contractions and using academic register</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q2" value="c" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Writing as many words as possible</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-question pb-6 border-b border-slate-200">
+                                <p class="font-semibold text-slate-900 mb-4">3. Which connector indicates contrast?</p>
+                                <div class="space-y-3">
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q3" value="a" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Furthermore</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q3" value="b" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Therefore</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q3" value="c" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">Nevertheless</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-question pb-6 border-b border-slate-200">
+                                <p class="font-semibold text-slate-900 mb-4">4. In the ITEP rubric, what percentage does "Task Fulfillment" represent?</p>
+                                <div class="space-y-3">
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q4" value="a" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">10%</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q4" value="b" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">25%</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q4" value="c" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">50%</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-question">
+                                <p class="font-semibold text-slate-900 mb-4">5. What is the minimum recommended length for Task 2 (Essay)?</p>
+                                <div class="space-y-3">
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q5" value="a" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">150 words</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q5" value="b" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">250 words</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                                        <input type="radio" name="q5" value="c" class="w-4 h-4 text-primary mr-3">
+                                        <span class="text-slate-700">400 words</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button onclick="submitQuiz()" class="mt-8 w-full py-4 bg-gradient-to-r from-primary to-secondary text-white rounded-xl font-bold text-lg hover:opacity-90 transition-opacity shadow-lg">
+                            Check Answers
+                        </button>
+                        
+                        <div id="quiz-results" class="mt-6 hidden">
+                            <!-- Results appear here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-auto lg:ml-72">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                <div class="text-sm text-slate-600">
+                    <strong>ITEP Writing Guide</strong> - Unit 4 Complete Study Material
+                </div>
+                <div class="text-xs text-slate-500">
+                    Works offline • Mobile responsive • No server required
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // State management
+        let viewedChapters = new Set();
+        let completedExercises = 0;
+        
+        const prompts = {
+            '1': 'Should governments spend more money on space exploration or environmental protection? Give your opinion.',
+            '2': 'Discuss the advantages and disadvantages of social media for teenagers.',
+            '3': 'Traffic congestion is a major problem in cities. What are the causes and what solutions can you suggest?',
+            '4': 'Some people prefer to work for large companies, while others prefer small businesses. Compare both options and give your opinion.',
+            '5': 'Climate change is considered by many to be the biggest threat to humanity. Do you agree or disagree?'
+        };
+        
+        const sampleEssays = {
+            '1': `In recent decades, the allocation of government funding has become a contentious issue, particularly regarding whether resources should be directed toward space exploration or environmental protection. While both areas merit attention, I strongly believe that environmental protection should receive priority funding due to its immediate impact on human survival and quality of life.
+
+The primary argument for prioritizing environmental protection lies in the urgent nature of ecological crises facing our planet. Climate change, deforestation, and pollution pose immediate threats to human health and biodiversity. For instance, rising sea levels already endanger coastal communities, while air pollution contributes to millions of premature deaths annually. Addressing these issues requires substantial financial investment in renewable energy, sustainable infrastructure, and conservation efforts. Without immediate action, irreversible damage to ecosystems may occur, compromising the well-being of future generations.
+
+However, proponents of space exploration argue that technological advancements derived from space research benefit society indirectly. Satellite technology, for example, has improved weather forecasting and communication systems. Nevertheless, these benefits, while valuable, do not address the immediate existential threats posed by environmental degradation. Furthermore, many space technologies could be developed through international collaboration, reducing the burden on individual governments.
+
+In conclusion, although space exploration offers potential long-term benefits, environmental protection constitutes a more pressing priority for government funding. The survival and health of current and future populations depend on preserving our planet's ecological balance. Governments should therefore allocate the majority of relevant resources to addressing environmental challenges before investing heavily in space exploration.`,
+            '2': `The proliferation of social media platforms has fundamentally transformed how teenagers communicate, learn, and perceive the world. While these technologies offer significant advantages in terms of connectivity and educational opportunities, they also present notable risks to adolescent development. This essay will examine both the positive and negative implications of social media use among young people.
+
+On the positive side, social media facilitates unprecedented connectivity and educational opportunities. Teenagers can maintain relationships across geographical distances, collaborate on academic projects, and access diverse perspectives on global issues. For example, platforms like Instagram and TikTok have enabled young activists to organize environmental campaigns and raise awareness about social justice issues. Additionally, educational content creators provide supplementary learning resources that can enhance traditional schooling. These connections can foster a sense of community and belonging, particularly for marginalized youth who may struggle to find support in their immediate environments.
+
+Conversely, excessive social media use poses significant risks to mental health and personal development. The constant comparison with curated online personas can lead to decreased self-esteem and increased anxiety among teenagers. Research conducted by the Royal College of Psychiatrists indicates a correlation between heavy social media use and higher rates of depression in adolescents. Moreover, the addictive nature of these platforms often results in decreased physical activity and sleep deprivation, further compromising well-being. Cyberbullying represents another serious concern, as the anonymity of online interactions can facilitate harassment with devastating consequences.
+
+In conclusion, while social media offers valuable tools for connection and learning, its negative impacts on adolescent mental health cannot be ignored. Parents and educators should guide teenagers toward responsible usage that maximizes benefits while minimizing harm. Ultimately, balanced engagement with these platforms, combined with offline activities and face-to-face interactions, represents the most beneficial approach for healthy development.`
+        };
+        
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.querySelector('.mobile-menu');
+            const overlay = document.querySelector('.overlay');
+            menu.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+        }
+        
+        // Chapter navigation
+        function showChapter(chapterId) {
+            // Hide all chapters
+            document.querySelectorAll('.chapter-section').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Show selected chapter
+            document.getElementById('chapter-' + chapterId).classList.add('active');
+            
+            // Update desktop navigation
+            document.querySelectorAll('.chapter-nav-desktop').forEach(nav => {
+                nav.classList.remove('bg-indigo-50', 'text-primary', 'font-semibold');
+                nav.querySelector('span:first-child').classList.remove('bg-primary', 'text-white');
+                nav.querySelector('span:first-child').classList.add('bg-slate-100', 'text-slate-500');
+            });
+            
+            const activeNav = document.querySelector(`.chapter-nav-desktop[data-chapter="${chapterId}"]`);
+            if (activeNav) {
+                activeNav.classList.add('bg-indigo-50', 'text-primary', 'font-semibold');
+                activeNav.querySelector('span:first-child').classList.remove('bg-slate-100', 'text-slate-500');
+                activeNav.querySelector('span:first-child').classList.add('bg-primary', 'text-white');
+            }
+            
+            // Track progress
+            if (!viewedChapters.has(chapterId)) {
+                viewedChapters.add(chapterId);
+                updateProgress();
+            }
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function updateProgress() {
+            const progress = (viewedChapters.size / 10) * 100;
+            
+            // Update all progress bars
+            document.getElementById('global-progress-bar').style.width = progress + '%';
+            document.getElementById('header-progress').textContent = Math.round(progress) + '%';
+            document.getElementById('desktop-progress-bar').style.width = progress + '%';
+            document.getElementById('desktop-progress-text').textContent = Math.round(progress) + '%';
+            document.getElementById('mobile-progress-bar').style.width = progress + '%';
+            document.getElementById('mobile-progress-text').textContent = viewedChapters.size + '/10 chapters';
+            
+            // Show checkmarks on completed chapters
+            viewedChapters.forEach(ch => {
+                const desktopNav = document.querySelector(`.chapter-nav-desktop[data-chapter="${ch}"]`);
+                if (desktopNav) {
+                    desktopNav.querySelector('.check-icon').classList.remove('opacity-0');
+                    desktopNav.querySelector('.check-icon').classList.add('text-green-500');
+                }
+            });
+        }
+        
+        // Practice area functions
+        function loadPrompt() {
+            const select = document.getElementById('prompt-select');
+            const promptText = prompts[select.value];
+            document.getElementById('current-prompt').textContent = '"' + promptText + '"';
+        }
+        
+        function countWords() {
+            const text = document.getElementById('essay-textarea').value;
+            const words = text.trim().split(/\\s+/).filter(w => w.length > 0).length;
+            document.getElementById('word-count').textContent = words + ' words';
+            
+            const progress = Math.min((words / 250) * 100, 100);
+            const progressBar = document.getElementById('word-progress');
+            progressBar.style.width = progress + '%';
+            
+            if (words >= 250) {
+                progressBar.classList.remove('bg-primary');
+                progressBar.classList.add('bg-green-500');
+            } else {
+                progressBar.classList.add('bg-primary');
+                progressBar.classList.remove('bg-green-500');
+            }
+        }
+        
+        function clearText() {
+            document.getElementById('essay-textarea').value = '';
+            countWords();
+            document.getElementById('analysis-results').classList.add('hidden');
+        }
+        
+        function loadSample() {
+            const select = document.getElementById('prompt-select');
+            const essay = sampleEssays[select.value] || sampleEssays['1'];
+            document.getElementById('essay-textarea').value = essay;
+            countWords();
+        }
+        
+        function analyzeEssay() {
+            const text = document.getElementById('essay-textarea').value;
+            const words = text.trim().split(/\\s+/).filter(w => w.length > 0).length;
+            const resultsDiv = document.getElementById('analysis-results');
+            
+            let analysisHTML = '<h3 class="font-bold text-lg mb-4">Essay Analysis Results</h3><div class="space-y-3">';
+            
+            // Word count
+            if (words < 250) {
+                analysisHTML += '<div class="flex items-start text-red-600"><i class="fas fa-exclamation-circle mt-1 mr-2"></i><div><strong>Word count insufficient:</strong> You need at least 250 words. Currently: ' + words + '</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div><strong>Word count adequate:</strong> ' + words + ' words</div></div>';
+            }
+            
+            // Introduction check
+            if (text.toLowerCase().includes('introduction') || text.match(/\\b(first|firstly|to begin|in recent|nowadays|currently|this essay|in this)\\b/i)) {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div>Introduction appears to be present.</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-amber-600"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i><div>Consider adding a clearer introduction with a thesis statement.</div></div>';
+            }
+            
+            // Connectors check
+            const connectors = text.match(/\\b(however|furthermore|moreover|therefore|consequently|nevertheless|although|in addition|thus|hence)\\b/gi);
+            if (connectors && connectors.length >= 3) {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div>Good use of connectors (' + connectors.length + ' found).</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-amber-600"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i><div>Add more connectors to improve cohesion (however, furthermore, therefore...).</div></div>';
+            }
+            
+            // Contractions check
+            const contractions = text.match(/\\b(can't|won't|don't|isn't|aren't|wasn't|weren't|haven't|hasn't|it's|that's|there's|they're|you're)\\b/i);
+            if (!contractions) {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div>No contractions detected. Good formal style!</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-red-600"><i class="fas fa-times-circle mt-1 mr-2"></i><div>Remove contractions: found "' + contractions.join('", "') + '". Use "cannot" instead of "can\'t", etc.</div></div>';
+            }
+            
+            // Conclusion check
+            if (text.toLowerCase().includes('conclusion') || text.match(/\\b(in conclusion|to sum up|overall|in summary|to conclude)\\b/i)) {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div>Conclusion detected.</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-amber-600"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i><div>Add a conclusion that summarizes your main points.</div></div>';
+            }
+            
+            // Academic vocabulary
+            const academicWords = text.match(/\\b(furthermore|moreover|consequently|substantial|significant|demonstrate|indicate|argue|contend|nevertheless|therefore|however|detrimental|advantageous)\\b/gi);
+            if (academicWords && academicWords.length >= 5) {
+                analysisHTML += '<div class="flex items-start text-green-600"><i class="fas fa-check-circle mt-1 mr-2"></i><div>Good range of academic vocabulary.</div></div>';
+            } else {
+                analysisHTML += '<div class="flex items-start text-amber-600"><i class="fas fa-exclamation-triangle mt-1 mr-2"></i><div>Try to use more academic vocabulary (significant, consequently, demonstrate...).</div></div>';
+            }
+            
+            analysisHTML += '</div>';
+            resultsDiv.innerHTML = analysisHTML;
+            resultsDiv.classList.remove('hidden');
+            
+            completedExercises++;
+        }
+        
+        // Quiz functions
+        function submitQuiz() {
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'c',
+                q4: 'b',
+                q5: 'b'
+            };
+            
+            let score = 0;
+            let total = 5;
+            
+            for (let q in answers) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers[q]) {
+                    score++;
+                }
+            }
+            
+            const resultsDiv = document.getElementById('quiz-results');
+            const percentage = (score / total) * 100;
+            
+            let message, bgClass, icon;
+            if (percentage === 100) {
+                message = 'Perfect! You have mastered the fundamental ITEP Writing concepts.';
+                bgClass = 'bg-green-100 text-green-800 border-green-300';
+                icon = '🎉';
+            } else if (percentage >= 80) {
+                message = 'Very good! You have solid understanding, just review a few details.';
+                bgClass = 'bg-blue-100 text-blue-800 border-blue-300';
+                icon = '👍';
+            } else if (percentage >= 60) {
+                message = 'Fair. We recommend reviewing the chapters where you made mistakes.';
+                bgClass = 'bg-yellow-100 text-yellow-800 border-yellow-300';
+                icon = '⚠️';
+            } else {
+                message = 'You need more study. Review all chapters before your exam.';
+                bgClass = 'bg-red-100 text-red-800 border-red-300';
+                icon = '📚';
+            }
+            
+            resultsDiv.innerHTML = `
+                <div class="${bgClass} border rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-2">${icon}</div>
+                    <div class="text-3xl font-bold mb-2">${score}/${total}</div>
+                    <div class="font-semibold">${message}</div>
+                </div>
+            `;
+            resultsDiv.classList.remove('hidden');
+            
+            completedExercises++;
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            showChapter('intro');
+        });
+        
+        // Close mobile menu on resize if open
+        window.addEventListener('resize', function() {
+            if (window.innerWidth >= 1024) {
+                document.querySelector('.mobile-menu').classList.remove('open');
+                document.querySelector('.overlay').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+</body>
+</html>
